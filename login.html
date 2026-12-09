@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | Club & Society</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="login" data-root="">
+<header class="site-header" id="siteHeader"><div class="header-inner">
+<a class="brand" href="index.html">Club & Society<small>YIC Service Portal</small></a>
+</div></header>
+<main class="auth-page">
+<section class="auth-card">
+<h1>Welcome Back</h1>
+<p>Login to your account.</p>
+<form id="loginForm" novalidate>
+<div class="form-group"><label for="email">Email</label><input id="email" type="email" required><div class="error"></div></div>
+<div class="form-group"><label for="password">Password</label><input id="password" type="password" minlength="6" required><div class="error"></div></div>
+<label><input id="remember" type="checkbox"> Remember me</label>
+<div class="actions"><button class="btn" type="submit">Login</button><button id="forgot" class="btn secondary" type="button">Forgot Password</button></div>
+<div id="loginMessage" class="notice" hidden aria-live="polite"></div>
+</form>
+<p>Don't have an account? <a href="register.html">Register</a></p>
+</section>
+</main>
+<footer class="footer" id="siteFooter">Club & Society Management System</footer>
+</body>
+</html>

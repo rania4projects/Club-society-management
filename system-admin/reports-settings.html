@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reports & Settings | Club & Society</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/system-admin.js" defer></script>
+</head>
+<body data-page="system-admin-reports-settings" data-root="../" data-role="system_admin">
+<header class="site-header" id="siteHeader"><div class="header-inner">
+<a class="brand" href="dashboard.html">Club & Society<small>System Administrator</small></a>
+</div></header>
+<main class="container">
+<div class="page-heading"><h1>Reports & Settings</h1><p>Generate system reports and manage event registration settings.</p></div>
+<div class="grid grid-2">
+<section class="card">
+<h2>Reports</h2>
+<p>Generate a report from the current database records.</p>
+<button id="generateReport" class="btn" type="button">Generate Report</button>
+<div id="reportMessage" class="notice" hidden aria-live="polite"></div>
+<div id="reportBox" class="table-wrap" hidden style="margin-top:16px">
+<table><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody id="reportList"></tbody></table>
+<div class="actions"><button id="downloadReport" class="btn secondary" type="button">Download CSV</button></div>
+</div>
+</section>
+<section class="card">
+<h2>System Settings</h2>
+<div class="form-group"><label><input type="checkbox" id="eventRegistration"> Enable event registration</label></div>
+<button id="saveSettings" class="btn" type="button">Save Settings</button>
+<div id="settingsMessage" class="notice" hidden aria-live="polite"></div>
+</section>
+</div>
+</main>
+<footer class="footer" id="siteFooter">Club & Society Management System</footer>
+</body>
+</html>

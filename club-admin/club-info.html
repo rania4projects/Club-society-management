@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Club Information | Club & Society</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/club-admin.js" defer></script>
+</head>
+<body data-page="club-admin-club-info" data-root="../" data-role="club_admin">
+<header class="site-header" id="siteHeader"><div class="header-inner">
+<a class="brand" href="dashboard.html">Club & Society<small>Club Administrator</small></a>
+</div></header>
+<main class="container">
+<div class="page-heading"><h1>Club Information</h1><p>Edit the information of an assigned club.</p></div>
+<div class="form-group"><label for="clubSelect">Managed Club</label><select id="clubSelect"></select></div>
+<section class="card form-card">
+<form id="clubForm" novalidate>
+<div class="form-group"><label for="clubName">Club Name</label><input id="clubName" required><div class="error"></div></div>
+<div class="form-group"><label for="description">Description</label><textarea id="description" required></textarea><div class="error"></div></div>
+<div class="form-group"><label for="location">Location</label><input id="location" required><div class="error"></div></div>
+<div class="form-group"><label for="logo">Club Logo</label><input id="logo" type="file" accept="image/jpeg,image/png,image/gif,image/webp"><div class="error"></div></div>
+<img id="logoPreview" class="club-logo" alt="Club logo preview" hidden>
+<button class="btn" type="submit">Save Changes</button>
+<div id="clubMessage" class="notice" hidden aria-live="polite"></div>
+</form>
+</section>
+</main>
+<footer class="footer" id="siteFooter">Club & Society Management System</footer>
+</body>
+</html>

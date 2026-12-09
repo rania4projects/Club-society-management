@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Dashboard | Club & Society</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/student.js" defer></script>
+</head>
+<body data-page="student-dashboard" data-root="../" data-role="student">
+<header class="site-header" id="siteHeader"><div class="header-inner">
+<a class="brand" href="dashboard.html">Club & Society<small>Student</small></a>
+</div></header>
+<main class="container">
+<section class="hero"><h1 id="hello">Student Dashboard</h1><p>View clubs, events, announcements and your memberships.</p></section>
+<div id="statsRoot"></div>
+<div id="msg" class="notice" hidden aria-live="polite"></div>
+<div class="grid grid-2 dashboard-panels">
+<section class="card"><h2>Upcoming Events</h2><div id="upcomingRoot"><p class="muted">Loading…</p></div></section>
+<section class="card"><h2>Latest Announcements</h2><div id="latestRoot"><p class="muted">Loading…</p></div></section>
+</div>
+</main>
+<footer class="footer" id="siteFooter">Club & Society Management System</footer>
+</body>
+</html>

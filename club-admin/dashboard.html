@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Club Administrator Dashboard | Club & Society</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/club-admin.js" defer></script>
+</head>
+<body data-page="club-admin-dashboard" data-root="../" data-role="club_admin">
+<header class="site-header" id="siteHeader"><div class="header-inner">
+<a class="brand" href="dashboard.html">Club & Society<small>Club Administrator</small></a>
+</div></header>
+<main class="container">
+<div class="page-heading"><h1>Club Administrator Dashboard</h1><p>Manage assigned clubs, members, events and announcements.</p></div>
+<section class="card">
+<div class="form-group"><label for="clubSelect">Managed Club</label><select id="clubSelect"></select></div>
+<h2 id="clubName">Club</h2><p id="clubStatus"></p>
+<div id="statsRoot"></div>
+<div class="actions dashboard-actions"><a class="btn" href="members.html">Review Requests</a><a class="btn secondary" href="events.html">Manage Events</a><a class="btn secondary" href="announcements.html">Post Announcement</a></div>
+</section>
+<div id="msg" class="notice" hidden aria-live="polite"></div>
+</main>
+<footer class="footer" id="siteFooter">Club & Society Management System</footer>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>User Management | Club & Society</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/system-admin.js" defer></script>
+</head>
+<body data-page="system-admin-users" data-root="../" data-role="system_admin">
+<header class="site-header" id="siteHeader"><div class="header-inner">
+<a class="brand" href="dashboard.html">Club & Society<small>System Administrator</small></a>
+</div></header>
+<main class="container">
+<div class="page-heading"><h1>User Management</h1><p>Add users, manage roles and activate or deactivate accounts.</p></div>
+<section class="card form-card">
+<form id="userForm" novalidate>
+<input id="userId" type="hidden">
+<div class="form-group"><label for="userName">Name</label><input id="userName" required><div class="error"></div></div>
+<div class="form-group"><label for="userEmail">Email</label><input id="userEmail" type="email" required><div class="error"></div></div>
+<div class="form-group"><label for="userStudentId">Student ID</label><input id="userStudentId" data-digits><div class="error"></div></div>
+<div class="form-group"><label for="userPhone">Phone</label><input id="userPhone" type="tel"><div class="error"></div></div>
+<div class="form-group"><label for="userRole">Role</label><select id="userRole"><option value="student">Student</option><option value="club_admin">Club Administrator</option><option value="system_admin">System Administrator</option></select></div>
+<div class="form-group"><label for="userStatus">Status</label><select id="userStatus"><option value="active">Active</option><option value="inactive">Inactive</option></select></div>
+<div class="form-group"><label for="userPassword">Password</label><input id="userPassword" type="password" minlength="6" required><div class="error"></div></div>
+<div class="actions"><button id="saveUserBtn" class="btn" type="submit">Add User</button><button id="cancelUserEdit" class="btn secondary" type="button" hidden>Cancel Edit</button></div>
+</form>
+</section>
+<div id="msg" class="notice" hidden aria-live="polite"></div>
+<div class="table-wrap"><table><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Status</th><th>Student ID</th><th>Action</th></tr></thead><tbody id="userList"></tbody></table></div>
+</main>
+<footer class="footer" id="siteFooter">Club & Society Management System</footer>
+</body>
+</html>

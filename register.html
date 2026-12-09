@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register | Club & Society</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="register" data-root="">
+<header class="site-header" id="siteHeader"><div class="header-inner">
+<a class="brand" href="index.html">Club & Society<small>YIC Service Portal</small></a>
+</div></header>
+<main class="auth-page">
+<section class="auth-card">
+<h1>Create Account</h1>
+<p>Enter your information to create an account.</p>
+<form id="registerForm" novalidate>
+<div class="form-group"><label for="fullName">Full Name</label><input id="fullName" type="text" required><div class="error"></div></div>
+<div class="form-group"><label for="registerEmail">Email</label><input id="registerEmail" type="email" required><div class="error"></div></div>
+<div class="form-group"><label for="studentId">Student ID</label><input id="studentId" type="text" data-digits required><div class="error"></div></div>
+<div class="form-group"><label for="phone">Phone Number</label><input id="phone" type="tel" required><div class="error"></div></div>
+<div class="form-group"><label for="password">Password</label><input id="password" type="password" minlength="6" required><div class="error"></div></div>
+<div class="form-group"><label for="confirmPassword">Confirm Password</label><input id="confirmPassword" type="password" minlength="6" required><div class="error"></div></div>
+<button class="btn" type="submit">Register</button>
+<div id="registerMessage" class="notice" hidden aria-live="polite"></div>
+</form></section>
+</main>
+<footer class="footer" id="siteFooter">Club & Society Management System</footer>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Club Management | Club & Society</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/system-admin.js" defer></script>
+</head>
+<body data-page="system-admin-clubs" data-root="../" data-role="system_admin">
+<header class="site-header" id="siteHeader"><div class="header-inner">
+<a class="brand" href="dashboard.html">Club & Society<small>System Administrator</small></a>
+</div></header>
+<main class="container">
+<div class="page-heading"><h1>Club Management</h1><p>Create, approve, assign and manage clubs.</p></div>
+<section class="card form-card">
+<form id="clubForm" novalidate>
+<input id="clubId" type="hidden">
+<div class="form-group"><label for="clubName">Club Name</label><input id="clubName" required><div class="error"></div></div>
+<div class="form-group"><label for="clubDescription">Description</label><textarea id="clubDescription" required></textarea><div class="error"></div></div>
+<div class="form-group"><label for="clubLocation">Location</label><input id="clubLocation" required><div class="error"></div></div>
+<div class="form-group"><label for="clubManager">Club Administrator</label><select id="clubManager"></select></div>
+<div class="form-group"><label for="clubLogo">Club Logo (optional)</label><input id="clubLogo" type="file" accept="image/jpeg,image/png,image/gif,image/webp"><div class="error"></div></div>
+<img id="clubLogoPreview" class="club-logo" alt="Club logo preview" hidden>
+<div class="form-group"><label for="clubStatus">Status</label><select id="clubStatus"><option value="pending">Pending</option><option value="active">Active</option><option value="inactive">Inactive</option></select></div>
+<div class="actions"><button id="saveClubBtn" class="btn" type="submit">Create Club</button><button id="cancelClubEdit" class="btn secondary" type="button" hidden>Cancel Edit</button></div>
+</form>
+</section>
+<div id="msg" class="notice" hidden aria-live="polite"></div>
+<input class="search-input" data-target="#clubList tr" placeholder="Search clubs">
+<div class="table-wrap"><table><thead><tr><th>Club</th><th>Administrator</th><th>Status</th><th>Location</th><th>Action</th></tr></thead><tbody id="clubList"></tbody></table></div>
+</main>
+<footer class="footer" id="siteFooter">Club & Society Management System</footer>
+</body>
+</html>

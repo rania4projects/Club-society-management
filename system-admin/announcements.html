@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Announcements | Club & Society</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/system-admin.js" defer></script>
+</head>
+<body data-page="system-admin-announcements" data-root="../" data-role="system_admin">
+<header class="site-header" id="siteHeader"><div class="header-inner">
+<a class="brand" href="dashboard.html">Club & Society<small>System Administrator</small></a>
+</div></header>
+<main class="container">
+<div class="page-heading"><h1>Announcements</h1><p>Manage announcements published by clubs.</p></div>
+<section class="card form-card">
+<form id="annForm" novalidate>
+<input id="aId" type="hidden">
+<div class="form-group"><label for="aClub">Club</label><select id="aClub" required></select><div class="error"></div></div>
+<div class="form-group"><label for="aTitle">Title</label><input id="aTitle" required><div class="error"></div></div>
+<div class="form-group"><label for="aContent">Content</label><textarea id="aContent" required></textarea><div class="error"></div></div>
+<div class="form-group"><label for="aStatus">Status</label><select id="aStatus"><option value="published">Published (visible to students)</option><option value="draft">Draft</option><option value="archived">Archived</option></select><div class="error"></div></div>
+<div class="actions"><button id="saveBtn" class="btn" type="submit">Publish</button><button id="resetBtn" class="btn secondary" type="button" hidden>Cancel Edit</button></div>
+</form>
+</section>
+<div id="msg" class="notice" hidden aria-live="polite"></div>
+<input class="search-input" data-target="#list tr" placeholder="Search announcements">
+<div class="table-wrap"><table><thead><tr><th>Title</th><th>Club</th><th>Publish Date</th><th>Author</th><th>Status</th><th>Action</th></tr></thead><tbody id="list"></tbody></table></div>
+</main>
+<footer class="footer" id="siteFooter">Club & Society Management System</footer>
+</body>
+</html>

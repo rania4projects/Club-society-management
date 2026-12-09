@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Members Management | Club & Society</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/club-admin.js" defer></script>
+</head>
+<body data-page="club-admin-members" data-root="../" data-role="club_admin">
+<header class="site-header" id="siteHeader"><div class="header-inner">
+<a class="brand" href="dashboard.html">Club & Society<small>Club Administrator</small></a>
+</div></header>
+<main class="container">
+<div class="page-heading"><h1>Members Management</h1><p>Review membership requests and manage approved members.</p></div>
+<div class="form-group"><label for="clubSelect">Managed Club</label><select id="clubSelect"></select></div>
+<div class="table-wrap"><table><thead><tr><th>Student</th><th>Student ID</th><th>Status</th><th>Join Date</th><th>Action</th></tr></thead><tbody id="memberList"></tbody></table></div>
+<div id="msg" class="notice" hidden aria-live="polite"></div>
+</main>
+<footer class="footer" id="siteFooter">Club & Society Management System</footer>
+</body>
+</html>
